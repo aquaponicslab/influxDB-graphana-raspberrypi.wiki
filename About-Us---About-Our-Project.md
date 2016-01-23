@@ -1,10 +1,3 @@
-# TL;DR
-
-Welcome to this repo 🚀
-
-The outcome of this file is to document the beginnings of our data stack, why we made the decision we made, how we got them set up, what hardware we are using and so on.  
-
-
 # ABOUT AQUAPONICS LAB
 
 Aquaponics Lab (http://aquaponicslab.org) is a not for profit organisation dedicated to developing hardware and software solutions for individuals, communities, and businesses using aquaponics as a farming or educational tool. 
