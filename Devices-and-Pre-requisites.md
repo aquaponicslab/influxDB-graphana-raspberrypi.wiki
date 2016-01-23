@@ -10,8 +10,8 @@ Welcome to the influxDB-graphana-raspberrypi
 # Set up the Pi
 
 * Download Jessie Lite from https://www.raspberrypi.org/downloads/raspbian/ 
-* * For this build the Pi will run 'headless' (not using a monitor, keyboard, mouse)
-* * All controls will be carried out via SSH 
+** For this build the Pi will run 'headless' (not using a monitor, keyboard, mouse)
+** All controls will be carried out via SSH 
 
 * Install (burn) the image on your microSD card
 * * An SD card with a minimum of 8GB needed, class10 recommended 
