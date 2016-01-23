@@ -1,1 +1,1 @@
-![GitHub Footer Banner](http://i.imgur.com/ZLbfUd6.png)
+![GitHub Footer Banner](http://i.imgur.com/OWAhj7v.png)
